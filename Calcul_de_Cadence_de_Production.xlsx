@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calcul de Cadence de Production</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        h2 {
+            text-align: center;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        .input {
+            background-color: #add8e6;
+        }
+        .simulation {
+            background-color: #f9f9f9;
+        }
+        .bold {
+            font-weight: bold;
+        }
+        .center {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>Calcul de Cadence de Production</h2>
+    <div>
+        <h3 class="bold center">SECTION 1: Paramètres d'entrée</h3>
+        <table>
+            <tr>
+                <th class="input">Heures de production</th>
+                <th class="input">Quantité totale à produire</th>
+                <th class="input">Nombre de machines</th>
+                <th class="input">Poids unitaire produit</th>
+            </tr>
+            <tr>
+                <td class="input">[Input]</td>
+                <td class="input">[Input]</td>
+                <td class="input">[Input]</td>
+                <td class="input">[Input]</td>
+            </tr>
+        </table>
+    </div>
+    <div>
+        <h3 class="bold center">SECTION 2: Résultats calculés</h3>
+        <table>
+            <tr>
+                <th>Production cible ligne</th>
+                <th>Production par machine</th>
+                <th>Cadence nécessaire</th>
+            </tr>
+            <tr>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+        </table>
+    </div>
+    <div>
+        <h3 class="bold center">SECTION 3: Table de simulation</h3>
+        <table>
+            <tr>
+                <th>Nombre de machines</th>
+                <th>Production par machine</th>
+                <th>Cadence nécessaire</th>
+            </tr>
+            <!-- Simulation Rows  -->
+            <tr class="simulation">
+                <td>1</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+            <tr class="simulation">
+                <td>2</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+            <tr class="simulation">
+                <td>3</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+            <tr class="simulation">
+                <td>4</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+            <tr class="simulation">
+                <td>5</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+            <tr class="simulation">
+                <td>6</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+            <tr class="simulation">
+                <td>7</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+            <tr class="simulation">
+                <td>8</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+            <tr class="simulation">
+                <td>9</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+            <tr class="simulation">
+                <td>10</td>
+                <td>=[Formula]</td>
+                <td>=[Formula]</td>
+            </tr>
+        </table>
+    </div>
+    <script>
+        // You could add JavaScript to handle formulas automatically if necessary.
+    </script>
+</body>
+</html>
